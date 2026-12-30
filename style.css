@@ -1,0 +1,191 @@
+body {
+    background-color: pink;
+    color: palevioletred;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #b30059;
+    text-shadow: 1px 1px 2px white;
+    margin-bottom: 20px;
+}
+
+/* Таблица */
+table {
+    color: brown;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 800px;
+    border-collapse: collapse;
+    background-color: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 8px 20px rgba(179, 0, 89, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 12px 15px;
+    border: 1px solid #d87093;
+    vertical-align: top;
+    text-align: left;
+}
+
+th {
+    background-color: #ffb6c1;
+    color: #8b004b;
+    font-size: 1.1em;
+}
+
+tr:nth-child(even) {
+    background-color: rgba(255, 192, 203, 0.4);
+}
+
+/* Сердечко */
+.heart-container {
+    text-align: center;
+    margin: 10px 0;
+}
+
+.heart {
+    width: 80px;
+    height: auto;
+    animation: beat 1.5s infinite alternate;
+}
+
+@keyframes beat {
+    from { transform: scale(1); }
+    to { transform: scale(1.15); }
+}
+
+/* Новые блоки */
+.fill-section {
+    max-width: 700px;
+    margin: 30px auto;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    border: 2px dashed palevioletred;
+}
+
+.fill-section h2 {
+    color: #b30059;
+    margin-top: 0;
+    text-align: center;
+}
+
+.love-list {
+    padding-left: 20px;
+    color: #8b004b;
+    font-size: 1.1em;
+    line-height: 1.8;
+}
+
+.promise-text {
+    font-style: italic;
+    text-align: center;
+    color: #8b004b;
+    font-size: 1.1em;
+    padding: 10px;
+}
+
+.plans-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.plan-card {
+    background: #fff0f5;
+    border: 2px solid palevioletred;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    color: #8b004b;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.plan-card:hover {
+    transform: scale(1.03);
+    background: #ffe4e1;
+}
+
+/* RGB-текст (оставлен как был, но чуть улучшен) */
+.rgb-text {
+    display: inline-block;
+    background: linear-gradient(
+        90deg,
+        #ff0000,
+        #00ff00,
+        #0000ff,
+        #ff0000
+    );
+    background-size: 200% 100%;
+    animation: rgbShift 3s linear infinite;
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-weight: bold;
+}
+
+@keyframes rgbShift {
+    from { background-position: 200% 50%; }
+    to { background-position: 0% 50%; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.rgb-text {
+  display: inline-block;
+  background: linear-gradient(
+    90deg,
+    #ff0000,
+    #00ff00,
+    #0000ff,
+    #ff0000
+  );
+  background-size: 200% 100%;
+  animation: rgbShift 3s linear infinite;
+
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+
+@keyframes rgbShift {
+  from { background-position: 200% 50%; }
+  to { background-position: 0% 50%; }
+}
